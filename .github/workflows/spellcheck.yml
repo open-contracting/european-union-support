@@ -1,5 +1,8 @@
 name: Spell-check
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
 jobs:
   spellcheck:
     uses: open-contracting/.github/.github/workflows/spellcheck.yml@main
